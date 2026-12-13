@@ -1,0 +1,15 @@
+node_modules/
+.venv/
+dist/
+*.blend[0-9]*
+.DS_Store
+__pycache__/
+exports/
+previews/
+qa/*.json
+qa/*.jsonl
+qa/*.txt
+qa/decisions.md
+.env
+.env.*
+*.log

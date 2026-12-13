@@ -1,0 +1,15 @@
+Xiaomi SU7
+“SU7” by s1657270997
+https://sketchfab.com/3d-models/su7-7296a91633d74c6eb113010e2ed75eda
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+
+Local modifications for DriveSim: converted axes and units, calibrated dimensions,
+split and animated the four wheels and steering wheel, adjusted paint, windows
+and lights, added a display plate, live instrument screens and rear camera
+textures, and exported from Blender. This is an independent adaptation.
+No endorsement by the author or Xiaomi is implied.
+
+Source GLB mirror
+https://raw.githubusercontent.com/zcxiaobao/3d-gallery/8c92d85a50cf1b22acfb830afadace4596357b6f/su7/public/su7.glb
+Source SHA-256 086634cf44101edc3e605f4288ac1eaee1d4fdbd0878dc40f79c10f9f54a73ee

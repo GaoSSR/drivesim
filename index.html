@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>DriveSim · 自动驾驶仿真</title>
+  <link rel="stylesheet" href="/src/style.css">
+  <link rel="icon" href="data:,">
+</head>
+<body>
+  <main id="app">
+    <canvas id="view" aria-label="三维驾驶场景，拖动旋转，右键拖动平移，滚轮缩放"></canvas>
+    <div class="vignette"></div>
+    <header>
+      <div class="brand"><svg width="37" height="32" viewBox="0 0 38 32" fill="currentColor"><path d="M13 3H23L10 29H0Z"/><path d="M25 3L38 29H28L20 13Z"/><path d="M19 17L24 29H13Z" fill="#5df5da"/></svg>DriveSim</div>
+      <span class="live"><i></i><span id="status">L5 场景仿真</span></span>
+    </header>
+    <aside id="decision" class="glass" role="status" aria-live="polite"><strong></strong><p></p></aside>
+
+    <nav class="modes glass" aria-label="仿真场景">
+      <button id="highway" aria-pressed="true"><i data-icon="road"></i>高速公路</button>
+      <button id="viaduct" aria-pressed="false"><i data-icon="bridge"></i>城市高架</button>
+      <button id="city" aria-pressed="false"><i data-icon="blocks"></i>城市道路</button>
+    </nav>
+
+    <audio id="music" src="/audio/drive.mp3" loop preload="metadata"></audio>
+    <aside class="tools">
+      <button class="glass circle" id="sound" data-icon="muted" aria-label="开启背景音乐" title="开启背景音乐" aria-pressed="false"></button>
+      <button class="glass circle" id="language" aria-label="Switch to English" title="Switch to English">EN</button>
+      <button class="glass circle" data-icon="layers" id="layers" aria-expanded="false" aria-controls="settings" aria-label="影音设置" title="影音设置"></button>
+      <button class="glass circle" data-icon="expand" id="full" aria-label="全屏" title="全屏"></button>
+    </aside>
+    <section class="glass pop" id="settings" hidden>
+      <strong>影音设置</strong>
+      <label>规划路线<input type="checkbox" id="path" checked></label>
+      <label>感知光圈<input type="checkbox" id="radar" checked></label>
+      <label>驾驶解说<input type="checkbox" id="explain" checked></label>
+      <label>配乐音量<input type="range" min="0" max="100" id="volume" value="50"></label>
+      <button class="camera" id="rear" aria-pressed="false"><i data-icon="car"></i>锁定车尾视角</button>
+      <div class="color">车身颜色<div><button title="金属银" aria-label="金属银" aria-pressed="true" id="silver"></button><button title="曜石黑" aria-label="曜石黑" aria-pressed="false" id="black"></button></div></div>
+      <a class="credit" href="/models/CREDITS.txt" target="_blank" rel="noopener">模型 © s1657270997 · CC BY 4.0</a>
+    </section>
+
+    <aside id="clearance" hidden>
+      <div><strong id="targetLane"></strong><small id="rearNote">后视影像</small></div>
+      <div id="mirror"></div>
+      <div>
+      <span><span id="firstMetric">前方</span> <b id="ahead"></b></span>
+      <span><span id="secondMetric">后方</span> <b id="behind"></b></span></div>
+    </aside>
+    <section class="telemetry">
+      <div class="taskline"><span>L5</span><strong id="caseTitle"></strong><small id="mileage"></small></div>
+      <div class="speed"><strong id="velocity">0</strong><span>km/h</span><b id="speedLimit" hidden>120</b></div>
+      <div class="auto"><i data-icon="wheel"></i><span id="driveState">自动驾驶</span><span id="range"></span></div>
+    </section>
+    <section class="glass control" aria-label="仿真控制">
+      <button class="reset" id="reset" data-icon="reset" aria-label="重新开始" title="重新开始"></button>
+      <button class="play" id="play" data-icon="pause" aria-label="暂停" title="暂停（空格）"></button>
+      <div class="rate">
+        <button id="rate" aria-haspopup="true" aria-expanded="false" aria-label="播放速度"><span>1×</span><i data-icon="down"></i></button>
+        <div class="pop glass" id="speeds" hidden>
+          <button>0.25×</button><button>0.5×</button><button aria-pressed="true">1×</button><button>1.5×</button><button>2×</button>
+        </div>
+      </div>
+      <span class="divider"></span>
+      <button class="camera" id="follow" aria-pressed="true" title="自动跟车，进弯抬升，出弯回正"><i data-icon="car"></i>跟车</button>
+      <button class="camera" id="top" aria-pressed="false" title="一键俯视"><i data-icon="top"></i>俯视</button>
+      <button class="camera" id="cockpit" aria-pressed="false" title="驾驶舱"><i data-icon="wheel"></i>驾驶舱</button>
+      <button class="camera" id="detail" aria-pressed="false" title="小米 SU7 特写"><i data-icon="detail"></i>特写</button>
+    </section>
+    <aside class="zoom">
+      <button class="glass circle" data-icon="target" id="center" aria-label="定位主车" title="定位主车"></button>
+      <div class="glass">
+        <button data-icon="plus" id="in" aria-label="放大" title="放大"></button>
+        <button data-icon="minus" id="out" aria-label="缩小" title="缩小"></button>
+      </div>
+    </aside>
+    <div id="loading" role="status">正在加载驾驶场景…</div>
+  </main>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

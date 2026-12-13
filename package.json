@@ -1,0 +1,14 @@
+{
+  "name": "drivesim",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "models": "sculta eval --strict --out models/pier.glb models/pier.sculta && .venv/bin/python models/fleet.py && .venv/bin/python models/su7.py",
+    "test": "node --test"
+  },
+  "dependencies": { "three": "0.187.0" },
+  "devDependencies": { "sculta-3d": "0.4.6", "vite": "8.4.2" }
+}

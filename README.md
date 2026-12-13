@@ -14,8 +14,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/GaoSSR/drivesim/raw/refs/heads/media/drivesim-en.mp4"><b>English film</b></a> ·
-  <a href="https://github.com/GaoSSR/drivesim/raw/refs/heads/media/drivesim-zh.mp4"><b>中文视频</b></a> ·
+  <a href="https://gaossr.github.io/drivesim/?lang=en"><b>English film</b></a> ·
+  <a href="https://gaossr.github.io/drivesim/?lang=zh"><b>中文视频</b></a> ·
   <a href="#quick-start">Quick start</a> ·
   <a href="#controls">Controls</a> ·
   <a href="#simulation">Simulation</a>
@@ -28,12 +28,12 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/GaoSSR/drivesim/raw/refs/heads/media/drivesim-en.mp4"><img src="docs/images/preview.webp" width="760" alt="The SU7 approaches an elevated merge, turns through traffic, yields to a pedestrian and avoids a fallen crate"></a>
+  <a href="https://gaossr.github.io/drivesim/?lang=en"><img src="docs/images/preview.webp" width="760" alt="The SU7 approaches an elevated merge, turns through traffic, yields to a pedestrian and avoids a fallen crate"></a>
 </p>
 
 <p align="center">Full film · 1 min 56 s · 1080p · 30 fps · Stereo<br>
-  <a href="https://github.com/GaoSSR/drivesim/raw/refs/heads/media/drivesim-en.mp4">Download in English</a> &nbsp;·&nbsp;
-  <a href="https://github.com/GaoSSR/drivesim/raw/refs/heads/media/drivesim-zh.mp4">下载中文版</a>
+  <a href="https://gaossr.github.io/drivesim/?lang=en">Watch in English</a> &nbsp;·&nbsp;
+  <a href="https://gaossr.github.io/drivesim/?lang=zh">在线观看中文版</a>
 </p>
 
 ## Inside the drive
@@ -42,17 +42,17 @@ At **01:10**, watch the left rear view. A car accelerates to 160 km/h just as th
 
 | Film time | What to watch |
 | --- | --- |
-| 00:00 | A truck passes on the elevated road. The SU7 merges behind it, then moves left to pass. |
-| 00:18 | The exit lane separates from the main road and curves toward the city. |
-| 00:30 | Cross traffic clears the intersection. The queue starts on green and two lanes turn left together. |
-| 00:48 | A red car moves in from the right, follows the lane briefly and moves back. |
-| 00:56 | A pedestrian runs out from behind a truck. The SU7 stops and waits for the path to clear. |
-| 01:04 | A crate falls into the lane. The SU7 passes it on the right. |
-| 01:10 | A fast car approaching from behind interrupts a lane change. |
-| 01:22 | A car cuts in from the right while the left lane is occupied. The SU7 brakes in its lane. |
-| 01:28 | A rear-end crash ahead triggers hard braking and a detour. |
-| 01:37 | Cones close a lane through a work zone. |
-| 01:42 | The SU7 passes a pileup in fog, moves back left and accelerates. |
+| [00:00](https://gaossr.github.io/drivesim/?lang=en&t=0) | A truck passes on the elevated road. The SU7 merges behind it, then moves left to pass. |
+| [00:18](https://gaossr.github.io/drivesim/?lang=en&t=18) | The exit lane separates from the main road and curves toward the city. |
+| [00:30](https://gaossr.github.io/drivesim/?lang=en&t=30) | Cross traffic clears the intersection. The queue starts on green and two lanes turn left together. |
+| [00:48](https://gaossr.github.io/drivesim/?lang=en&t=48) | A red car moves in from the right, follows the lane briefly and moves back. |
+| [00:56](https://gaossr.github.io/drivesim/?lang=en&t=56) | A pedestrian runs out from behind a truck. The SU7 stops and waits for the path to clear. |
+| [01:04](https://gaossr.github.io/drivesim/?lang=en&t=64) | A crate falls into the lane. The SU7 passes it on the right. |
+| [01:10](https://gaossr.github.io/drivesim/?lang=en&t=70) | A fast car approaching from behind interrupts a lane change. |
+| [01:22](https://gaossr.github.io/drivesim/?lang=en&t=82) | A car cuts in from the right while the left lane is occupied. The SU7 brakes in its lane. |
+| [01:28](https://gaossr.github.io/drivesim/?lang=en&t=88) | A rear-end crash ahead triggers hard braking and a detour. |
+| [01:37](https://gaossr.github.io/drivesim/?lang=en&t=97) | Cones close a lane through a work zone. |
+| [01:42](https://gaossr.github.io/drivesim/?lang=en&t=102) | The SU7 passes a pileup in fog, moves back left and accelerates. |
 
 ## Quick start
 

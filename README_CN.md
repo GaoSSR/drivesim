@@ -14,8 +14,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/GaoSSR/drivesim/raw/refs/heads/media/drivesim-zh.mp4"><b>中文视频</b></a> ·
-  <a href="https://github.com/GaoSSR/drivesim/raw/refs/heads/media/drivesim-en.mp4"><b>English film</b></a> ·
+  <a href="https://gaossr.github.io/drivesim/?lang=zh"><b>中文视频</b></a> ·
+  <a href="https://gaossr.github.io/drivesim/?lang=en"><b>English film</b></a> ·
   <a href="#快速开始">快速开始</a> ·
   <a href="#操作指南">操作指南</a> ·
   <a href="#仿真原理">仿真原理</a>
@@ -28,12 +28,12 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/GaoSSR/drivesim/raw/refs/heads/media/drivesim-zh.mp4"><img src="docs/images/preview.webp" width="760" alt="银色 SU7 从匝道并入高架，在车流中左转，停车礼让行人并绕过高速落物"></a>
+  <a href="https://gaossr.github.io/drivesim/?lang=zh"><img src="docs/images/preview.webp" width="760" alt="银色 SU7 从匝道并入高架，在车流中左转，停车礼让行人并绕过高速落物"></a>
 </p>
 
 <p align="center">完整影片 · 1 分 56 秒 · 1080p · 30 帧/秒 · 立体声<br>
-  <a href="https://github.com/GaoSSR/drivesim/raw/refs/heads/media/drivesim-zh.mp4">下载中文版</a> &nbsp;·&nbsp;
-  <a href="https://github.com/GaoSSR/drivesim/raw/refs/heads/media/drivesim-en.mp4">Download in English</a>
+  <a href="https://gaossr.github.io/drivesim/?lang=zh">在线观看中文版</a> &nbsp;·&nbsp;
+  <a href="https://gaossr.github.io/drivesim/?lang=en">Watch in English</a>
 </p>
 
 ## 行车片段
@@ -42,17 +42,17 @@
 
 | 影片时间 | 路况与决策 |
 | --- | --- |
-| 00:00 | 弯匝道与高架主路并行。货车从左侧驶过，主车汇入它后方的空隙，随后向左变道准备超车。 |
-| 00:18 | 提前进入减速车道，沿出口匝道驶向城区。 |
-| 00:30 | 红灯时排队等候横向车流通过。绿灯亮起，跟随车队起步，两排车辆同时左转。 |
-| 00:48 | 红车从右侧切入，主车留出跟车距离，直到红车驶回右侧车道。 |
-| 00:56 | 货车挡住斑马线，行人突然跑出。主车刹停，等行人通过后再起步。 |
-| 01:04 | 前车货箱掉落，主车向右变道绕开。 |
-| 01:10 | 左后车提速逼近，主车中止变道，等快车通过后再并线。 |
-| 01:22 | 右侧车辆加塞，左侧也有来车。主车保持车道，直线减速。 |
-| 01:28 | 前方发生追尾，主车紧急制动后从右侧绕行。 |
-| 01:37 | 施工锥桶封闭车道，主车从左侧通过施工区。 |
-| 01:42 | 浓雾中绕过连环事故，驶回左侧车道并恢复车速。 |
+| [00:00](https://gaossr.github.io/drivesim/?lang=zh&t=0) | 弯匝道与高架主路并行。货车从左侧驶过，主车汇入它后方的空隙，随后向左变道准备超车。 |
+| [00:18](https://gaossr.github.io/drivesim/?lang=zh&t=18) | 提前进入减速车道，沿出口匝道驶向城区。 |
+| [00:30](https://gaossr.github.io/drivesim/?lang=zh&t=30) | 红灯时排队等候横向车流通过。绿灯亮起，跟随车队起步，两排车辆同时左转。 |
+| [00:48](https://gaossr.github.io/drivesim/?lang=zh&t=48) | 红车从右侧切入，主车留出跟车距离，直到红车驶回右侧车道。 |
+| [00:56](https://gaossr.github.io/drivesim/?lang=zh&t=56) | 货车挡住斑马线，行人突然跑出。主车刹停，等行人通过后再起步。 |
+| [01:04](https://gaossr.github.io/drivesim/?lang=zh&t=64) | 前车货箱掉落，主车向右变道绕开。 |
+| [01:10](https://gaossr.github.io/drivesim/?lang=zh&t=70) | 左后车提速逼近，主车中止变道，等快车通过后再并线。 |
+| [01:22](https://gaossr.github.io/drivesim/?lang=zh&t=82) | 右侧车辆加塞，左侧也有来车。主车保持车道，直线减速。 |
+| [01:28](https://gaossr.github.io/drivesim/?lang=zh&t=88) | 前方发生追尾，主车紧急制动后从右侧绕行。 |
+| [01:37](https://gaossr.github.io/drivesim/?lang=zh&t=97) | 施工锥桶封闭车道，主车从左侧通过施工区。 |
+| [01:42](https://gaossr.github.io/drivesim/?lang=zh&t=102) | 浓雾中绕过连环事故，驶回左侧车道并恢复车速。 |
 
 ## 快速开始
 

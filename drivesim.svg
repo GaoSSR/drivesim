@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="1000" height="1000" role="img" aria-label="DriveSim">
+  <defs>
+    <filter id="wobble" x="-10%" y="-10%" width="120%" height="120%">
+      <feTurbulence type="fractalNoise" baseFrequency=".016" numOctaves="2" seed="7" result="grain"/>
+      <feDisplacementMap in="SourceGraphic" in2="grain" scale="5.5" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+  </defs>
+  <rect width="100%" height="100%" fill="#CBCADB"/>
+  <path fill="#FAF9F5" d="M188 456C250 302 340 183 516 176C670 173 805 273 813 458C828 648 696 807 487 821C298 835 112 655 188 456Z"/>
+  <g stroke="#141413" stroke-linecap="round" stroke-linejoin="round" stroke-width="12" fill="#141413" filter="url(#wobble)">
+    <path d="M591 193C561 418 579 448 792 448C571 503 511 509 439 788C462 557 440 532 231 542C472 480 497 449 591 193Z"/>
+    <path d="M394 632C339 677 211 753 184 700C143 626 320 462 418 390C576 274 743 218 796 275C860 342 672 559 534 647Q486 682 469 686" fill="none" stroke-width="14"/>
+    <path d="M636 639Q691 601 746 536" fill="none"/>
+    <path d="M314 269L321 241L324 269L354 277L323 284L314 315L311 283L282 281Z" stroke-width="9"/>
+  </g>
+  <g fill="#141413">
+    <circle cx="257" cy="538" r="32"/>
+    <circle cx="716" cy="255" r="24"/>
+    <circle cx="682" cy="708" r="19"/>
+  </g>
+</svg>
